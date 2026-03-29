@@ -1,0 +1,72 @@
+[
+  {
+    "player_name": "Virat Kohli",
+    "player_type": "Batsman",
+    "player_country": "India",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm medium",
+    "rating": 95,
+    "player_price": 500,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Babar Azam",
+    "player_type": "Batsman",
+    "player_country": "Pakistan",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm offbreak",
+    "rating": 92,
+    "player_price": 1000,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Ben Stokes",
+    "player_type": "All-rounder",
+    "player_country": "England",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Right-arm fast-medium",
+    "rating": 94,
+    "player_price": 1000,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Shakib Al Hasan",
+    "player_type": "All-rounder",
+    "player_country": "Bangladesh",
+    "batting_style": "Left-hand bat",
+    "bowling_style": "Left-arm orthodox",
+    "rating": 93,
+    "player_price": 231300,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Jasprit Bumrah",
+    "player_type": "Bowler",
+    "player_country": "India",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Right-arm fast",
+    "rating": 91,
+    "player_price": 500,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Trent Boult",
+    "player_type": "Bowler",
+    "player_country": "New Zealand",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "Left-arm fast-medium",
+    "rating": 90,
+    "player_price": 2000,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  },
+  {
+    "player_name": "Jos Buttler",
+    "player_type": "Wicketkeeper-Batsman",
+    "player_country": "England",
+    "batting_style": "Right-hand bat",
+    "bowling_style": "None",
+    "rating": 93,
+    "player_price": 1800,
+    "player_img": "https://upload.wikimedia.org/wikipedia/commons/1/15/Virat_Kohli_portrait.jpg"
+  }
+]
